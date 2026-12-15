@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajasthan BCI Seat Finder — Search &amp; Multi-Filter Explorer</title>
+  <link rel="stylesheet" href="roster.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-badge">BCI</div>
+      <div>
+        <h1 id="pageTitle">Rajasthan BCI Seat Finder</h1>
+        <p id="pageSubtitle" class="subtitle">
+          (&#x0916;) &#x092c;&#x0947;&#x0938;&#x093f;&#x0915; &#x0915;&#x092e;&#x094d;&#x092a;&#x094d;&#x092f;&#x0942;&#x091f;&#x0930; &#x0905;&#x0928;&#x0941;&#x0926;&#x0947;&#x0936;&#x0915; &bull; RajKaj Ref No.: 22397996 &bull; Page 5 of 26
+        </p>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language mode">
+        <button type="button" class="seg-btn is-active" data-lang="bi">EN + &#x0939;&#x093f;&#x0902;</button>
+        <button type="button" class="seg-btn" data-lang="en">EN</button>
+        <button type="button" class="seg-btn" data-lang="hi">&#x0939;&#x093f;&#x0902;&#x0926;&#x0940;</button>
+      </div>
+      <button type="button" id="exportCsvBtn" class="btn btn-ghost">Export CSV</button>
+      <button type="button" id="exportJsonBtn" class="btn btn-ghost">Export JSON</button>
+      <button type="button" id="printBtn" class="btn btn-ghost">Print</button>
+      <button type="button" id="mobileFilterBtn" class="btn btn-primary mobile-only">Filters</button>
+    </div>
+  </header>
+
+  <section class="kpi-strip" aria-label="Summary statistics">
+    <div class="kpi kpi-accent">
+      <span class="kpi-label" data-i18n="kpiMatching">Matching Seats</span>
+      <strong id="kpiMatching" class="kpi-value">2,736</strong>
+      <span id="kpiMatchingSub" class="kpi-sub">37 of 37 districts</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label" data-i18n="kpiGrand">Grand Total (&#x0915;&#x0941;&#x0932; &#x092a;&#x0926;)</span>
+      <strong id="kpiGrand" class="kpi-value">2,736</strong>
+      <span id="kpiGrandSub" class="kpi-sub">Official total: 2,736</span>
+    </div>
+    <div class="kpi kpi-green">
+      <span class="kpi-label" data-i18n="kpiFresh">Fresh / Remaining (&#x0936;&#x0947;&#x0937; &#x092a;&#x0926;)</span>
+      <strong id="kpiFresh" class="kpi-value">1,172</strong>
+      <span id="kpiFreshSub" class="kpi-sub">Official: 1,172</span>
+    </div>
+    <div class="kpi kpi-amber">
+      <span class="kpi-label" data-i18n="kpiBacklogSC">Backlog SC</span>
+      <strong id="kpiBacklogSC" class="kpi-value">694</strong>
+      <span id="kpiBacklogSCSub" class="kpi-sub">Official: 694</span>
+    </div>
+    <div class="kpi kpi-purple">
+      <span class="kpi-label" data-i18n="kpiBacklogST">Backlog ST</span>
+      <strong id="kpiBacklogST" class="kpi-value">870</strong>
+      <span id="kpiBacklogSTSub" class="kpi-sub">Official: 870</span>
+    </div>
+    <div class="kpi kpi-blue">
+      <span class="kpi-label" data-i18n="kpiPwbd">PwBD 4% (&#x0928;&#x093f;&#x0903;&#x0936;&#x0915;&#x094d;&#x0924;&#x091c;&#x0928;)</span>
+      <strong id="kpiPwbd" class="kpi-value">56</strong>
+      <span id="kpiPwbdSub" class="kpi-sub">+ 340 carried fwd</span>
+    </div>
+    <div class="kpi kpi-teal">
+      <span class="kpi-label" data-i18n="kpiSports">Sportsperson 2%</span>
+      <strong id="kpiSports" class="kpi-value">19</strong>
+      <span id="kpiSportsSub" class="kpi-sub">Official: 19</span>
+    </div>
+  </section>
+
+  <div class="layout">
+    <aside id="filterDrawer" class="filters-panel" aria-label="Filters">
+      <div class="panel-head">
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="mode-tab is-active" data-mode="custom">All Filters</button>
+          <button type="button" class="mode-tab" data-mode="profile">My Eligibility</button>
+        </div>
+        <div class="panel-head-actions">
+          <button type="button" id="resetFiltersBtn" class="link-btn">Reset all</button>
+          <button type="button" id="closeDrawerBtn" class="btn-icon mobile-only" aria-label="Close">&times;</button>
+        </div>
+      </div>
+
+      <div class="filters-scroll">
+        <!-- Search box always visible -->
+        <div class="filter-group">
+          <label class="filter-label" for="searchInput" data-i18n="searchLabel">Search District / S.No. / Alias</label>
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="e.g. Barmer, Jaipur, Dholpur, 16..." autocomplete="off" />
+            <button type="button" id="clearSearchBtn" class="clear-btn" title="Clear search" hidden>&times;</button>
+          </div>
+        </div>
+
+        <!-- MODE A: Custom Multi-Filter -->
+        <div id="customFiltersPane">
+          <div class="filter-group">
+            <div class="filter-label-row">
+              <span class="filter-label" data-i18n="poolLabel">Recruitment Pool</span>
+            </div>
+            <div class="chip-grid" id="poolChips">
+              <button type="button" class="chip is-active" data-pool="all">All (2,736)</button>
+              <button type="button" class="chip" data-pool="fresh">Fresh / &#x0936;&#x0947;&#x0937; (1,172)</button>
+              <button type="button" class="chip" data-pool="backlog_all">Backlog SC+ST (1,564)</button>
+              <button type="button" class="chip" data-pool="backlog_sc">Backlog SC (694)</button>
+              <button type="button" class="chip" data-pool="backlog_st">Backlog ST (870)</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label-row">
+              <span class="filter-label" data-i18n="categoryLabel">Vertical Category (&#x0935;&#x0930;&#x094d;&#x0917;)</span>
+              <button type="button" class="mini-link" id="clearCatsBtn">All</button>
+            </div>
+            <div class="chip-grid" id="categoryChips">
+              <button type="button" class="chip" data-cat="ur">UR</button>
+              <button type="button" class="chip" data-cat="ews">EWS 10%</button>
+              <button type="button" class="chip" data-cat="sc">SC 16%</button>
+              <button type="button" class="chip" data-cat="st">ST 12%</button>
+              <button type="button" class="chip" data-cat="obc">OBC 21%</button>
+              <button type="button" class="chip" data-cat="mbc">MBC 5%</button>
+              <button type="button" class="chip" data-cat="sahariya">Sahariya</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label-row">
+              <span class="filter-label" data-i18n="subcatLabel">Sub-Category / Gender / ESM</span>
+              <button type="button" class="mini-link" id="clearSubcatsBtn">All</button>
+            </div>
+            <div class="chip-grid" id="subcatChips">
+              <button type="button" class="chip" data-sub="gen">Open / Gen (&#x0938;&#x093e;&#x092e;&#x093e;&#x0928;&#x094d;&#x092f;)</button>
+              <button type="button" class="chip" data-sub="female">Female Total 30%</button>
+              <button type="button" class="chip" data-sub="femaleGen">Female Gen 20%</button>
+              <button type="button" class="chip" data-sub="widow">Widow 8% (&#x0935;&#x093f;&#x0927;&#x0935;&#x093e;)</button>
+              <button type="button" class="chip" data-sub="divorcee">Divorcee 2% (&#x092a;&#x0930;&#x093f;&#x0924;&#x094d;&#x092f;&#x0915;&#x094d;&#x0924;&#x093e;)</button>
+              <button type="button" class="chip" data-sub="esm">ESM 12.5%</button>
+              <button type="button" class="chip" data-sub="esmCarriedForward">ESM Carried Fwd</button>
+            </div>
+            <p class="hint">When Backlog SC/ST is active, Open/Female/Widow/Divorcee filter the backlog columns directly.</p>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label-row">
+              <span class="filter-label" data-i18n="pwbdLabel">PwBD 4% (&#x0928;&#x093f;&#x0903;&#x0936;&#x0915;&#x094d;&#x0924;&#x091c;&#x0928;) &amp; Sports 2%</span>
+              <button type="button" class="mini-link" id="clearSpecialBtn">Clear</button>
+            </div>
+            <div class="chip-grid" id="specialChips">
+              <button type="button" class="chip" data-spec="pwbd_current">Any PwBD 1% (Current)</button>
+              <button type="button" class="chip" data-spec="pwbd_cf">Any PwBD (Carried Fwd)</button>
+              <button type="button" class="chip" data-spec="vi">VI Blind/LV 1%</button>
+              <button type="button" class="chip" data-spec="viCarriedForward">VI Carried Fwd</button>
+              <button type="button" class="chip" data-spec="hi">HI Hearing 1%</button>
+              <button type="button" class="chip" data-spec="hiCarriedForward">HI Carried Fwd</button>
+              <button type="button" class="chip" data-spec="ld">LD Locomotor 1%</button>
+              <button type="button" class="chip" data-spec="ldCarriedForward">LD Carried Fwd</button>
+              <button type="button" class="chip" data-spec="md">MD/ID Autism 1%</button>
+              <button type="button" class="chip" data-spec="mdCarriedForward">MD/ID Carried Fwd</button>
+              <button type="button" class="chip" data-spec="sports">Sportsperson 2%</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODE B: Candidate Profile Eligibility Finder -->
+        <div id="profileFiltersPane" hidden>
+          <div class="profile-banner">
+            Select your candidate profile to calculate exact eligible seats per district (including your category, gender/widow/divorcee quota, optional UR Open, SC/ST Backlog, and special horizontal quotas).
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="profCategory">Your Category</label>
+            <select id="profCategory" class="select-input">
+              <option value="ur">UR / General</option>
+              <option value="ews">EWS (10%)</option>
+              <option value="sc">SC (16%)</option>
+              <option value="st">ST (12%)</option>
+              <option value="obc" selected>OBC (21%)</option>
+              <option value="mbc">MBC (5%)</option>
+              <option value="sahariya">Sahariya</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="profGender">Gender / Marital Status</label>
+            <select id="profGender" class="select-input">
+              <option value="male">Male / Open</option>
+              <option value="femaleGen">Female (General)</option>
+              <option value="widow">Female (Widow / &#x0935;&#x093f;&#x0927;&#x0935;&#x093e;)</option>
+              <option value="divorcee">Female (Divorcee / &#x092a;&#x0930;&#x093f;&#x0924;&#x094d;&#x092f;&#x0915;&#x094d;&#x0924;&#x093e;)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="profSpecial">Horizontal Special Quota (Optional)</label>
+            <select id="profSpecial" class="select-input">
+              <option value="none">None</option>
+              <option value="esm">Ex-Servicemen (ESM)</option>
+              <option value="vi">PwBD — Blind / Low Vision (VI)</option>
+              <option value="hi">PwBD — Hearing Impaired (HI)</option>
+              <option value="ld">PwBD — Locomotor / CP / MD (LD)</option>
+              <option value="md">PwBD — Autism / ID / Multiple (MD)</option>
+              <option value="sports">Outstanding Sportsperson (2%)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="check-row">
+              <input type="checkbox" id="profIncludeUR" checked />
+              <span>Include Unreserved (UR) Open seats</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="profIncludeBacklog" checked />
+              <span>Include SC / ST Backlog seats (when SC/ST)</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="profIncludeCF" checked />
+              <span>Include Carried-Forward seats (ESM / PwBD)</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- District Group & Threshold Filters (Always Available) -->
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label" data-i18n="districtPresetLabel">District Scope</span>
+            <button type="button" class="mini-link" id="clearDistrictsBtn">All 37</button>
+          </div>
+          <div class="chip-grid" id="districtPresetChips">
+            <button type="button" class="chip is-active" data-dpreset="all">All 37</button>
+            <button type="button" class="chip" data-dpreset="new7">New 7 Districts</button>
+            <button type="button" class="chip" data-dpreset="old30">Original 30</button>
+            <button type="button" class="chip" data-dpreset="hasFresh">Fresh &gt; 0</button>
+            <button type="button" class="chip" data-dpreset="hasBacklog">Backlog &gt; 0</button>
+            <button type="button" class="chip" data-dpreset="hasSahariya">Sahariya &gt; 0</button>
+          </div>
+          <details class="district-picker">
+            <summary id="districtPickerSummary">Pick specific districts (all 37 selected)</summary>
+            <div class="district-picker-actions">
+              <button type="button" id="selectAllDistBtn" class="mini-link">Select all</button>
+              <button type="button" id="deselectAllDistBtn" class="mini-link">Clear all</button>
+            </div>
+            <div id="districtCheckList" class="district-checklist"></div>
+          </details>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label" data-i18n="thresholdLabel">Availability &amp; Thresholds</span>
+          <label class="check-row">
+            <input type="checkbox" id="onlyNonZeroChk" />
+            <span>Only districts with &gt; 0 matching seats</span>
+          </label>
+          <div class="threshold-grid">
+            <div>
+              <label class="mini-label" for="minMatchInput">Min Matching &ge;</label>
+              <input type="number" id="minMatchInput" min="0" value="0" class="num-input" />
+            </div>
+            <div>
+              <label class="mini-label" for="minGrandInput">Min Grand Total &ge;</label>
+              <input type="number" id="minGrandInput" min="0" value="0" class="num-input" />
+            </div>
+            <div>
+              <label class="mini-label" for="minFreshInput">Min Fresh &ge;</label>
+              <input type="number" id="minFreshInput" min="0" value="0" class="num-input" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+
+    <main class="content">
+      <div class="toolbar">
+        <div class="view-tabs" role="tablist">
+          <button type="button" class="view-tab is-active" data-view="cards">Cards &amp; Breakdown</button>
+          <button type="button" class="view-tab" data-view="matrix">Full Official Matrix (79 Cols)</button>
+          <button type="button" class="view-tab" data-view="summary">Category Summary</button>
+        </div>
+
+        <div class="toolbar-right">
+          <span id="activeFilterSummary" class="filter-badge">Showing all 37 districts</span>
+          <label class="sort-wrap">
+            <span>Sort:</span>
+            <select id="sortSelect" class="select-compact">
+              <option value="match_desc">Matching Seats (High &rarr; Low)</option>
+              <option value="match_asc">Matching Seats (Low &rarr; High)</option>
+              <option value="sno_asc">Official S.No. (1 &rarr; 37)</option>
+              <option value="dist_asc">District Name (A &rarr; Z)</option>
+              <option value="dist_desc">District Name (Z &rarr; A)</option>
+              <option value="grand_desc">Grand Total (High &rarr; Low)</option>
+              <option value="fresh_desc">Fresh Remaining (High &rarr; Low)</option>
+              <option value="bsc_desc">Backlog SC (High &rarr; Low)</option>
+              <option value="bst_desc">Backlog ST (High &rarr; Low)</option>
+              <option value="pwbd_desc">PwBD Total (High &rarr; Low)</option>
+              <option value="sports_desc">Sportsperson (High &rarr; Low)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="activeChipsBar" class="active-chips-bar" hidden></div>
+
+      <!-- VIEW 1: Cards -->
+      <section id="cardsView" class="view-pane"></section>
+
+      <!-- VIEW 2: Full Official Matrix -->
+      <section id="matrixView" class="view-pane" hidden>
+        <div class="matrix-controls">
+          <span class="hint">Sticky District &amp; Header enabled. Matching columns are highlighted; zero-value columns can be dimmed or hidden.</span>
+          <label class="check-row compact">
+            <input type="checkbox" id="hideZeroColsChk" />
+            <span>Hide all-zero columns in filtered rows</span>
+          </label>
+        </div>
+        <div class="matrix-scroll" id="matrixScroll"></div>
+      </section>
+
+      <!-- VIEW 3: Category Summary -->
+      <section id="summaryView" class="view-pane" hidden></section>
+    </main>
+  </div>
+
+  <!-- District Detail Modal -->
+  <div id="detailModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h2 id="modalTitle">District</h2>
+          <p id="modalSub" class="subtitle"></p>
+        </div>
+        <button type="button" id="modalCloseBtn" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="roster.js"></script>
+</body>
+</html>

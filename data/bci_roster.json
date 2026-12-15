@@ -1,0 +1,4181 @@
+{
+  "meta": {
+    "titleEn": "Basic Computer Instructor (BCI) - District & Category-Wise Post Roster",
+    "titleHi": "(ख) बेसिक कम्प्यूटर अनुदेशक:-",
+    "rajKajRef": "22397996",
+    "page": "Page 5 of 26",
+    "districtCount": 37,
+    "categories": [
+      {
+        "key": "ur",
+        "labelEn": "Unreserved (UR)",
+        "labelHi": "अनारक्षित वर्ग",
+        "percent": null
+      },
+      {
+        "key": "ews",
+        "labelEn": "EWS (10%)",
+        "labelHi": "EWS वर्ग कुल 10 प्रतिशत",
+        "percent": 10
+      },
+      {
+        "key": "sc",
+        "labelEn": "SC (16%)",
+        "labelHi": "SC वर्ग कुल 16 प्रतिशत",
+        "percent": 16
+      },
+      {
+        "key": "st",
+        "labelEn": "ST (12%)",
+        "labelHi": "ST वर्ग कुल 12 प्रतिशत",
+        "percent": 12
+      },
+      {
+        "key": "obc",
+        "labelEn": "OBC (21%)",
+        "labelHi": "OBC वर्ग कुल 21 प्रतिशत",
+        "percent": 21
+      },
+      {
+        "key": "mbc",
+        "labelEn": "MBC (5%)",
+        "labelHi": "MBC वर्ग कुल 05 प्रतिशत",
+        "percent": 5
+      },
+      {
+        "key": "sahariya",
+        "labelEn": "Sahariya",
+        "labelHi": "सहरिया आदिम जाति वर्ग",
+        "percent": null
+      }
+    ]
+  },
+  "districts": [
+    {
+      "sno": 1,
+      "district": "AJMER",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 61,
+      "backlogSC": {
+        "total": 10,
+        "gen": 7,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 39,
+        "gen": 27,
+        "female": 8,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 12,
+      "categories": {
+        "ur": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "ews": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "obc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 4,
+        "hi": 0,
+        "hiCarriedForward": 4,
+        "ld": 0,
+        "ldCarriedForward": 4,
+        "md": 0,
+        "mdCarriedForward": 3,
+        "currentTotal": 0,
+        "carriedForwardTotal": 15,
+        "allTotal": 15
+      },
+      "sports": 0
+    },
+    {
+      "sno": 2,
+      "district": "ALWAR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 42,
+      "backlogSC": {
+        "total": 10,
+        "gen": 7,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 23,
+        "gen": 16,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "remainingTotal": 9,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "ews": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "st": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "obc": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 3,
+        "ld": 0,
+        "ldCarriedForward": 3,
+        "md": 0,
+        "mdCarriedForward": 3,
+        "currentTotal": 1,
+        "carriedForwardTotal": 12,
+        "allTotal": 13
+      },
+      "sports": 1
+    },
+    {
+      "sno": 3,
+      "district": "BARMER",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 187,
+      "backlogSC": {
+        "total": 41,
+        "gen": 30,
+        "female": 8,
+        "widow": 3,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 33,
+        "gen": 22,
+        "female": 7,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 113,
+      "categories": {
+        "ur": {
+          "gen": 28,
+          "female": 12,
+          "total": 40,
+          "femaleGen": 8,
+          "widow": 3,
+          "divorcee": 1,
+          "esm": 5,
+          "esmCarriedForward": 12
+        },
+        "ews": {
+          "gen": 8,
+          "female": 4,
+          "total": 12,
+          "femaleGen": 3,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 12,
+          "female": 6,
+          "total": 18,
+          "femaleGen": 4,
+          "widow": 2,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 5
+        },
+        "st": {
+          "gen": 10,
+          "female": 4,
+          "total": 14,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 4
+        },
+        "obc": {
+          "gen": 16,
+          "female": 7,
+          "total": 23,
+          "femaleGen": 5,
+          "widow": 1,
+          "divorcee": 1,
+          "esm": 2,
+          "esmCarriedForward": 7
+        },
+        "mbc": {
+          "gen": 4,
+          "female": 2,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 3,
+        "hi": 1,
+        "hiCarriedForward": 3,
+        "ld": 1,
+        "ldCarriedForward": 4,
+        "md": 1,
+        "mdCarriedForward": 3,
+        "currentTotal": 4,
+        "carriedForwardTotal": 13,
+        "allTotal": 17
+      },
+      "sports": 2
+    },
+    {
+      "sno": 4,
+      "district": "BHARATPUR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 14,
+      "backlogSC": {
+        "total": 4,
+        "gen": 3,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 10,
+        "gen": 7,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 0,
+      "categories": {
+        "ur": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "ews": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "st": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "obc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 0,
+        "carriedForwardTotal": 6,
+        "allTotal": 6
+      },
+      "sports": 0
+    },
+    {
+      "sno": 5,
+      "district": "BHILWARA",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 140,
+      "backlogSC": {
+        "total": 47,
+        "gen": 34,
+        "female": 9,
+        "widow": 4,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 47,
+        "gen": 33,
+        "female": 9,
+        "widow": 4,
+        "divorcee": 1
+      },
+      "remainingTotal": 46,
+      "categories": {
+        "ur": {
+          "gen": 11,
+          "female": 5,
+          "total": 16,
+          "femaleGen": 4,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 14
+        },
+        "ews": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "sc": {
+          "gen": 6,
+          "female": 2,
+          "total": 8,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 7
+        },
+        "st": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "obc": {
+          "gen": 7,
+          "female": 3,
+          "total": 10,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 9
+        },
+        "mbc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 5,
+        "hi": 0,
+        "hiCarriedForward": 5,
+        "ld": 0,
+        "ldCarriedForward": 5,
+        "md": 1,
+        "mdCarriedForward": 4,
+        "currentTotal": 2,
+        "carriedForwardTotal": 19,
+        "allTotal": 21
+      },
+      "sports": 1
+    },
+    {
+      "sno": 6,
+      "district": "BIKANER",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 83,
+      "backlogSC": {
+        "total": 17,
+        "gen": 13,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 29,
+        "gen": 20,
+        "female": 6,
+        "widow": 2,
+        "divorcee": 1
+      },
+      "remainingTotal": 37,
+      "categories": {
+        "ur": {
+          "gen": 9,
+          "female": 4,
+          "total": 13,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 11
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "st": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "obc": {
+          "gen": 5,
+          "female": 3,
+          "total": 8,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 6
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 3,
+        "ld": 0,
+        "ldCarriedForward": 0,
+        "md": 1,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 8,
+        "allTotal": 9
+      },
+      "sports": 0
+    },
+    {
+      "sno": 7,
+      "district": "BUNDI",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 62,
+      "backlogSC": {
+        "total": 9,
+        "gen": 6,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 19,
+        "gen": 13,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "remainingTotal": 34,
+      "categories": {
+        "ur": {
+          "gen": 9,
+          "female": 4,
+          "total": 13,
+          "femaleGen": 2,
+          "widow": 2,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 10
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 4,
+          "female": 2,
+          "total": 6,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "obc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 1,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 2,
+        "carriedForwardTotal": 8,
+        "allTotal": 10
+      },
+      "sports": 1
+    },
+    {
+      "sno": 8,
+      "district": "CHITTORGARH",
+      "aliases": [
+        "CHITTAURGARH"
+      ],
+      "isNewDistrict": false,
+      "grandTotal": 61,
+      "backlogSC": {
+        "total": 13,
+        "gen": 9,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 20,
+        "gen": 14,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "remainingTotal": 28,
+      "categories": {
+        "ur": {
+          "gen": 7,
+          "female": 3,
+          "total": 10,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 8
+        },
+        "ews": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 8,
+        "allTotal": 9
+      },
+      "sports": 1
+    },
+    {
+      "sno": 9,
+      "district": "CHURU",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 153,
+      "backlogSC": {
+        "total": 56,
+        "gen": 40,
+        "female": 11,
+        "widow": 4,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 53,
+        "gen": 37,
+        "female": 11,
+        "widow": 4,
+        "divorcee": 1
+      },
+      "remainingTotal": 44,
+      "categories": {
+        "ur": {
+          "gen": 10,
+          "female": 5,
+          "total": 15,
+          "femaleGen": 4,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 14
+        },
+        "ews": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "sc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 7
+        },
+        "st": {
+          "gen": 4,
+          "female": 2,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "obc": {
+          "gen": 6,
+          "female": 3,
+          "total": 9,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 8
+        },
+        "mbc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 5,
+        "hi": 0,
+        "hiCarriedForward": 5,
+        "ld": 0,
+        "ldCarriedForward": 5,
+        "md": 1,
+        "mdCarriedForward": 4,
+        "currentTotal": 1,
+        "carriedForwardTotal": 19,
+        "allTotal": 20
+      },
+      "sports": 0
+    },
+    {
+      "sno": 10,
+      "district": "DAUSA",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 29,
+      "backlogSC": {
+        "total": 4,
+        "gen": 3,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 4,
+        "gen": 3,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "remainingTotal": 21,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 2,
+          "female": 2,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 0,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 1,
+        "carriedForwardTotal": 5,
+        "allTotal": 6
+      },
+      "sports": 0
+    },
+    {
+      "sno": 11,
+      "district": "DHAULPUR",
+      "aliases": [
+        "DHOLPUR"
+      ],
+      "isNewDistrict": false,
+      "grandTotal": 64,
+      "backlogSC": {
+        "total": 20,
+        "gen": 14,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 15,
+        "gen": 11,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 29,
+      "categories": {
+        "ur": {
+          "gen": 6,
+          "female": 3,
+          "total": 9,
+          "femaleGen": 3,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 7
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 4,
+          "female": 2,
+          "total": 6,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 1,
+        "mdCarriedForward": 1,
+        "currentTotal": 1,
+        "carriedForwardTotal": 7,
+        "allTotal": 8
+      },
+      "sports": 0
+    },
+    {
+      "sno": 12,
+      "district": "GANGANAGAR",
+      "aliases": [
+        "SRI GANGANAGAR",
+        "SRIGANGANAGAR"
+      ],
+      "isNewDistrict": false,
+      "grandTotal": 70,
+      "backlogSC": {
+        "total": 20,
+        "gen": 14,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 32,
+        "gen": 22,
+        "female": 6,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 18,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 7
+        },
+        "ews": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 2,
+          "female": 2,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 1,
+          "total": 1,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 3,
+        "ld": 0,
+        "ldCarriedForward": 3,
+        "md": 1,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 11,
+        "allTotal": 12
+      },
+      "sports": 0
+    },
+    {
+      "sno": 13,
+      "district": "HANUMANGARH",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 96,
+      "backlogSC": {
+        "total": 27,
+        "gen": 20,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 33,
+        "gen": 22,
+        "female": 7,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 36,
+      "categories": {
+        "ur": {
+          "gen": 9,
+          "female": 5,
+          "total": 14,
+          "femaleGen": 4,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 12
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 4,
+          "female": 2,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "st": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "obc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 7
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 3,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 3,
+        "currentTotal": 1,
+        "carriedForwardTotal": 11,
+        "allTotal": 12
+      },
+      "sports": 1
+    },
+    {
+      "sno": 14,
+      "district": "JAIPUR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 68,
+      "backlogSC": {
+        "total": 29,
+        "gen": 20,
+        "female": 6,
+        "widow": 2,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 14,
+        "gen": 10,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 25,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 7
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 4,
+        "hi": 0,
+        "hiCarriedForward": 5,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 1,
+        "mdCarriedForward": 4,
+        "currentTotal": 1,
+        "carriedForwardTotal": 14,
+        "allTotal": 15
+      },
+      "sports": 0
+    },
+    {
+      "sno": 15,
+      "district": "JAISALMER",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 53,
+      "backlogSC": {
+        "total": 14,
+        "gen": 10,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 12,
+        "gen": 9,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 27,
+      "categories": {
+        "ur": {
+          "gen": 8,
+          "female": 4,
+          "total": 12,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 4
+        },
+        "ews": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sc": {
+          "gen": 2,
+          "female": 2,
+          "total": 4,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "obc": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 1,
+        "hiCarriedForward": 1,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 2,
+        "carriedForwardTotal": 4,
+        "allTotal": 6
+      },
+      "sports": 0
+    },
+    {
+      "sno": 16,
+      "district": "JALORE",
+      "aliases": [
+        "JALOR"
+      ],
+      "isNewDistrict": false,
+      "grandTotal": 179,
+      "backlogSC": {
+        "total": 35,
+        "gen": 24,
+        "female": 7,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 36,
+        "gen": 25,
+        "female": 7,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 108,
+      "categories": {
+        "ur": {
+          "gen": 29,
+          "female": 13,
+          "total": 42,
+          "femaleGen": 8,
+          "widow": 4,
+          "divorcee": 1,
+          "esm": 5,
+          "esmCarriedForward": 13
+        },
+        "ews": {
+          "gen": 7,
+          "female": 3,
+          "total": 10,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 4
+        },
+        "sc": {
+          "gen": 12,
+          "female": 5,
+          "total": 17,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 1,
+          "esm": 2,
+          "esmCarriedForward": 6
+        },
+        "st": {
+          "gen": 8,
+          "female": 4,
+          "total": 12,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 4
+        },
+        "obc": {
+          "gen": 15,
+          "female": 7,
+          "total": 22,
+          "femaleGen": 5,
+          "widow": 2,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 7
+        },
+        "mbc": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 2,
+        "viCarriedForward": 2,
+        "hi": 1,
+        "hiCarriedForward": 3,
+        "ld": 1,
+        "ldCarriedForward": 3,
+        "md": 1,
+        "mdCarriedForward": 3,
+        "currentTotal": 5,
+        "carriedForwardTotal": 11,
+        "allTotal": 16
+      },
+      "sports": 2
+    },
+    {
+      "sno": 17,
+      "district": "JHALAWAR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 88,
+      "backlogSC": {
+        "total": 24,
+        "gen": 17,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 19,
+        "gen": 13,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "remainingTotal": 45,
+      "categories": {
+        "ur": {
+          "gen": 12,
+          "female": 5,
+          "total": 17,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 1,
+          "esm": 2,
+          "esmCarriedForward": 10
+        },
+        "ews": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 6,
+          "female": 3,
+          "total": 9,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 6
+        },
+        "mbc": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 9,
+        "allTotal": 10
+      },
+      "sports": 1
+    },
+    {
+      "sno": 18,
+      "district": "JHUNJHUNU",
+      "aliases": [
+        "JHUNJHUNUN"
+      ],
+      "isNewDistrict": false,
+      "grandTotal": 121,
+      "backlogSC": {
+        "total": 51,
+        "gen": 36,
+        "female": 10,
+        "widow": 4,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 54,
+        "gen": 38,
+        "female": 11,
+        "widow": 4,
+        "divorcee": 1
+      },
+      "remainingTotal": 16,
+      "categories": {
+        "ur": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "ews": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 1,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 5,
+        "hi": 0,
+        "hiCarriedForward": 5,
+        "ld": 0,
+        "ldCarriedForward": 4,
+        "md": 1,
+        "mdCarriedForward": 4,
+        "currentTotal": 1,
+        "carriedForwardTotal": 18,
+        "allTotal": 19
+      },
+      "sports": 0
+    },
+    {
+      "sno": 19,
+      "district": "JODHPUR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 90,
+      "backlogSC": {
+        "total": 27,
+        "gen": 19,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 43,
+        "gen": 30,
+        "female": 9,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 20,
+      "categories": {
+        "ur": {
+          "gen": 4,
+          "female": 2,
+          "total": 6,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "ews": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 1,
+          "total": 1,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 4,
+        "ld": 0,
+        "ldCarriedForward": 3,
+        "md": 1,
+        "mdCarriedForward": 3,
+        "currentTotal": 1,
+        "carriedForwardTotal": 13,
+        "allTotal": 14
+      },
+      "sports": 0
+    },
+    {
+      "sno": 20,
+      "district": "KARAULI",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 19,
+      "backlogSC": {
+        "total": 5,
+        "gen": 4,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 3,
+        "gen": 2,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "remainingTotal": 11,
+      "categories": {
+        "ur": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "ews": {
+          "gen": 0,
+          "female": 1,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "st": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "obc": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 0,
+        "hiCarriedForward": 1,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 1,
+        "carriedForwardTotal": 4,
+        "allTotal": 5
+      },
+      "sports": 1
+    },
+    {
+      "sno": 21,
+      "district": "KOTA",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 44,
+      "backlogSC": {
+        "total": 5,
+        "gen": 4,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 7,
+        "gen": 5,
+        "female": 1,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 32,
+      "categories": {
+        "ur": {
+          "gen": 8,
+          "female": 4,
+          "total": 12,
+          "femaleGen": 2,
+          "widow": 2,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 9
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 2,
+          "female": 2,
+          "total": 4,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 1,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 2,
+        "carriedForwardTotal": 9,
+        "allTotal": 11
+      },
+      "sports": 1
+    },
+    {
+      "sno": 22,
+      "district": "NAGAUR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 65,
+      "backlogSC": {
+        "total": 19,
+        "gen": 13,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 26,
+        "gen": 18,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 1
+      },
+      "remainingTotal": 20,
+      "categories": {
+        "ur": {
+          "gen": 7,
+          "female": 3,
+          "total": 10,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 8
+        },
+        "ews": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 8,
+        "allTotal": 9
+      },
+      "sports": 0
+    },
+    {
+      "sno": 23,
+      "district": "PALI",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 119,
+      "backlogSC": {
+        "total": 33,
+        "gen": 22,
+        "female": 7,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 40,
+        "gen": 28,
+        "female": 8,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "remainingTotal": 46,
+      "categories": {
+        "ur": {
+          "gen": 12,
+          "female": 5,
+          "total": 17,
+          "femaleGen": 4,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 14
+        },
+        "ews": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "sc": {
+          "gen": 6,
+          "female": 2,
+          "total": 8,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 6
+        },
+        "st": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "obc": {
+          "gen": 6,
+          "female": 3,
+          "total": 9,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 8
+        },
+        "mbc": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 1,
+        "hiCarriedForward": 3,
+        "ld": 1,
+        "ldCarriedForward": 3,
+        "md": 0,
+        "mdCarriedForward": 3,
+        "currentTotal": 2,
+        "carriedForwardTotal": 12,
+        "allTotal": 14
+      },
+      "sports": 1
+    },
+    {
+      "sno": 24,
+      "district": "RAJSAMAND",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 83,
+      "backlogSC": {
+        "total": 32,
+        "gen": 22,
+        "female": 6,
+        "widow": 3,
+        "divorcee": 1
+      },
+      "backlogST": {
+        "total": 30,
+        "gen": 21,
+        "female": 6,
+        "widow": 2,
+        "divorcee": 1
+      },
+      "remainingTotal": 21,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 3,
+          "total": 8,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 7
+        },
+        "ews": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 1,
+          "total": 1,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 3,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 3,
+        "md": 1,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 10,
+        "allTotal": 11
+      },
+      "sports": 0
+    },
+    {
+      "sno": 25,
+      "district": "S. MADHOPUR",
+      "aliases": [
+        "SAWAI MADHOPUR",
+        "S.MADHOPUR",
+        "SAWAI_MADHOPUR"
+      ],
+      "isNewDistrict": false,
+      "grandTotal": 34,
+      "backlogSC": {
+        "total": 6,
+        "gen": 5,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 6,
+        "gen": 5,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "remainingTotal": 22,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 3,
+          "total": 8,
+          "femaleGen": 3,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 7
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 2,
+          "female": 2,
+          "total": 4,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 1,
+        "mdCarriedForward": 1,
+        "currentTotal": 1,
+        "carriedForwardTotal": 7,
+        "allTotal": 8
+      },
+      "sports": 0
+    },
+    {
+      "sno": 26,
+      "district": "SIKAR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 106,
+      "backlogSC": {
+        "total": 23,
+        "gen": 16,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 53,
+        "gen": 37,
+        "female": 11,
+        "widow": 4,
+        "divorcee": 1
+      },
+      "remainingTotal": 30,
+      "categories": {
+        "ur": {
+          "gen": 7,
+          "female": 3,
+          "total": 10,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 9
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "sc": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 0,
+          "esmCarriedForward": 7
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 5,
+        "hi": 0,
+        "hiCarriedForward": 5,
+        "ld": 0,
+        "ldCarriedForward": 4,
+        "md": 1,
+        "mdCarriedForward": 3,
+        "currentTotal": 2,
+        "carriedForwardTotal": 17,
+        "allTotal": 19
+      },
+      "sports": 1
+    },
+    {
+      "sno": 27,
+      "district": "SIROHI",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 49,
+      "backlogSC": {
+        "total": 11,
+        "gen": 8,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 14,
+        "gen": 10,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 24,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 3,
+          "total": 8,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 1,
+          "esm": 1,
+          "esmCarriedForward": 5
+        },
+        "ews": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 1,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 1,
+        "carriedForwardTotal": 5,
+        "allTotal": 6
+      },
+      "sports": 1
+    },
+    {
+      "sno": 28,
+      "district": "TONK",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 44,
+      "backlogSC": {
+        "total": 8,
+        "gen": 5,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 12,
+        "gen": 9,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 24,
+      "categories": {
+        "ur": {
+          "gen": 8,
+          "female": 3,
+          "total": 11,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 9
+        },
+        "ews": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 5
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 6,
+        "allTotal": 7
+      },
+      "sports": 0
+    },
+    {
+      "sno": 29,
+      "district": "UDAIPUR",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 41,
+      "backlogSC": {
+        "total": 4,
+        "gen": 3,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 16,
+        "gen": 12,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 21,
+      "categories": {
+        "ur": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 1,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 6
+        },
+        "ews": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 1,
+        "carriedForwardTotal": 6,
+        "allTotal": 7
+      },
+      "sports": 1
+    },
+    {
+      "sno": 30,
+      "district": "BALOTRA",
+      "aliases": [],
+      "isNewDistrict": true,
+      "grandTotal": 100,
+      "backlogSC": {
+        "total": 27,
+        "gen": 20,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 21,
+        "gen": 15,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "remainingTotal": 52,
+      "categories": {
+        "ur": {
+          "gen": 15,
+          "female": 6,
+          "total": 21,
+          "femaleGen": 5,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 8
+        },
+        "ews": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 6,
+          "female": 2,
+          "total": 8,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 7,
+          "female": 3,
+          "total": 10,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 5
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 1,
+        "hiCarriedForward": 1,
+        "ld": 1,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 3,
+        "carriedForwardTotal": 4,
+        "allTotal": 7
+      },
+      "sports": 1
+    },
+    {
+      "sno": 31,
+      "district": "BEAWAR",
+      "aliases": [],
+      "isNewDistrict": true,
+      "grandTotal": 46,
+      "backlogSC": {
+        "total": 16,
+        "gen": 12,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 25,
+        "gen": 17,
+        "female": 5,
+        "widow": 2,
+        "divorcee": 1
+      },
+      "remainingTotal": 5,
+      "categories": {
+        "ur": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "ews": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "st": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "obc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 8,
+        "allTotal": 9
+      },
+      "sports": 0
+    },
+    {
+      "sno": 32,
+      "district": "DEEG",
+      "aliases": [],
+      "isNewDistrict": true,
+      "grandTotal": 54,
+      "backlogSC": {
+        "total": 7,
+        "gen": 5,
+        "female": 1,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 13,
+        "gen": 9,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 34,
+      "categories": {
+        "ur": {
+          "gen": 11,
+          "female": 4,
+          "total": 15,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 5
+        },
+        "ews": {
+          "gen": 3,
+          "female": 0,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "st": {
+          "gen": 3,
+          "female": 0,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 5,
+          "female": 2,
+          "total": 7,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 1,
+        "hiCarriedForward": 1,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 2,
+        "carriedForwardTotal": 4,
+        "allTotal": 6
+      },
+      "sports": 0
+    },
+    {
+      "sno": 33,
+      "district": "DIDWANA-KUCHAMAN",
+      "aliases": [
+        "DIDWANA KUCHAMAN",
+        "DEEDWANA KUCHAMAN"
+      ],
+      "isNewDistrict": true,
+      "grandTotal": 38,
+      "backlogSC": {
+        "total": 15,
+        "gen": 11,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 22,
+        "gen": 16,
+        "female": 4,
+        "widow": 2,
+        "divorcee": 0
+      },
+      "remainingTotal": 1,
+      "categories": {
+        "ur": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "ews": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "st": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "obc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "mbc": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 1,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 1,
+        "carriedForwardTotal": 6,
+        "allTotal": 7
+      },
+      "sports": 0
+    },
+    {
+      "sno": 34,
+      "district": "PHALODI",
+      "aliases": [],
+      "isNewDistrict": true,
+      "grandTotal": 50,
+      "backlogSC": {
+        "total": 8,
+        "gen": 5,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 13,
+        "gen": 9,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 29,
+      "categories": {
+        "ur": {
+          "gen": 10,
+          "female": 3,
+          "total": 13,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 5
+        },
+        "ews": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "st": {
+          "gen": 3,
+          "female": 0,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 1,
+        "hiCarriedForward": 1,
+        "ld": 0,
+        "ldCarriedForward": 1,
+        "md": 0,
+        "mdCarriedForward": 1,
+        "currentTotal": 2,
+        "carriedForwardTotal": 4,
+        "allTotal": 6
+      },
+      "sports": 0
+    },
+    {
+      "sno": 35,
+      "district": "KHAIRTHAL-TIJARA",
+      "aliases": [
+        "KHAIRTHAL TIJARA"
+      ],
+      "isNewDistrict": true,
+      "grandTotal": 55,
+      "backlogSC": {
+        "total": 8,
+        "gen": 5,
+        "female": 2,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 16,
+        "gen": 12,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 31,
+      "categories": {
+        "ur": {
+          "gen": 10,
+          "female": 4,
+          "total": 14,
+          "femaleGen": 3,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 6
+        },
+        "ews": {
+          "gen": 3,
+          "female": 0,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "st": {
+          "gen": 3,
+          "female": 0,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 4
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 0,
+          "total": 1,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 1,
+        "hi": 1,
+        "hiCarriedForward": 2,
+        "ld": 0,
+        "ldCarriedForward": 2,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 2,
+        "carriedForwardTotal": 7,
+        "allTotal": 9
+      },
+      "sports": 0
+    },
+    {
+      "sno": 36,
+      "district": "KOTPUTLI-BEHROR",
+      "aliases": [
+        "KOTPUTLI BEHROR"
+      ],
+      "isNewDistrict": true,
+      "grandTotal": 74,
+      "backlogSC": {
+        "total": 7,
+        "gen": 5,
+        "female": 1,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 14,
+        "gen": 10,
+        "female": 3,
+        "widow": 1,
+        "divorcee": 0
+      },
+      "remainingTotal": 53,
+      "categories": {
+        "ur": {
+          "gen": 15,
+          "female": 6,
+          "total": 21,
+          "femaleGen": 5,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 8
+        },
+        "ews": {
+          "gen": 4,
+          "female": 1,
+          "total": 5,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 6,
+          "female": 2,
+          "total": 8,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 4
+        },
+        "st": {
+          "gen": 5,
+          "female": 1,
+          "total": 6,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "obc": {
+          "gen": 8,
+          "female": 3,
+          "total": 11,
+          "femaleGen": 2,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 5
+        },
+        "mbc": {
+          "gen": 2,
+          "female": 0,
+          "total": 2,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 0,
+          "female": 0,
+          "total": 0,
+          "femaleGen": 0,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 1,
+        "viCarriedForward": 2,
+        "hi": 1,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 0,
+        "md": 0,
+        "mdCarriedForward": 2,
+        "currentTotal": 3,
+        "carriedForwardTotal": 6,
+        "allTotal": 9
+      },
+      "sports": 1
+    },
+    {
+      "sno": 37,
+      "district": "BARAN",
+      "aliases": [],
+      "isNewDistrict": false,
+      "grandTotal": 54,
+      "backlogSC": {
+        "total": 2,
+        "gen": 2,
+        "female": 0,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "backlogST": {
+        "total": 4,
+        "gen": 3,
+        "female": 1,
+        "widow": 0,
+        "divorcee": 0
+      },
+      "remainingTotal": 48,
+      "categories": {
+        "ur": {
+          "gen": 12,
+          "female": 5,
+          "total": 17,
+          "femaleGen": 4,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 2,
+          "esmCarriedForward": 5
+        },
+        "ews": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "sc": {
+          "gen": 3,
+          "female": 1,
+          "total": 4,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "st": {
+          "gen": 2,
+          "female": 1,
+          "total": 3,
+          "femaleGen": 0,
+          "widow": 1,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 2
+        },
+        "obc": {
+          "gen": 3,
+          "female": 2,
+          "total": 5,
+          "femaleGen": 2,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 3
+        },
+        "mbc": {
+          "gen": 1,
+          "female": 1,
+          "total": 2,
+          "femaleGen": 1,
+          "widow": 0,
+          "divorcee": 0,
+          "esm": 0,
+          "esmCarriedForward": 1
+        },
+        "sahariya": {
+          "gen": 8,
+          "female": 4,
+          "total": 12,
+          "femaleGen": 2,
+          "widow": 2,
+          "divorcee": 0,
+          "esm": 1,
+          "esmCarriedForward": 0
+        }
+      },
+      "pwbd": {
+        "vi": 0,
+        "viCarriedForward": 2,
+        "hi": 0,
+        "hiCarriedForward": 2,
+        "ld": 1,
+        "ldCarriedForward": 1,
+        "md": 1,
+        "mdCarriedForward": 1,
+        "currentTotal": 2,
+        "carriedForwardTotal": 6,
+        "allTotal": 8
+      },
+      "sports": 1
+    }
+  ],
+  "totals": {
+    "sno": 0,
+    "district": "TOTAL",
+    "aliases": [],
+    "isNewDistrict": false,
+    "grandTotal": 2736,
+    "backlogSC": {
+      "total": 694,
+      "gen": 493,
+      "female": 138,
+      "widow": 56,
+      "divorcee": 7
+    },
+    "backlogST": {
+      "total": 870,
+      "gen": 610,
+      "female": 176,
+      "widow": 69,
+      "divorcee": 15
+    },
+    "remainingTotal": 1172,
+    "categories": {
+      "ur": {
+        "gen": 309,
+        "female": 134,
+        "total": 443,
+        "femaleGen": 94,
+        "widow": 32,
+        "divorcee": 8,
+        "esm": 39,
+        "esmCarriedForward": 274
+      },
+      "ews": {
+        "gen": 80,
+        "female": 31,
+        "total": 111,
+        "femaleGen": 22,
+        "widow": 6,
+        "divorcee": 3,
+        "esm": 2,
+        "esmCarriedForward": 76
+      },
+      "sc": {
+        "gen": 130,
+        "female": 55,
+        "total": 185,
+        "femaleGen": 39,
+        "widow": 14,
+        "divorcee": 2,
+        "esm": 8,
+        "esmCarriedForward": 123
+      },
+      "st": {
+        "gen": 95,
+        "female": 34,
+        "total": 129,
+        "femaleGen": 22,
+        "widow": 11,
+        "divorcee": 1,
+        "esm": 2,
+        "esmCarriedForward": 92
+      },
+      "obc": {
+        "gen": 169,
+        "female": 68,
+        "total": 237,
+        "femaleGen": 46,
+        "widow": 13,
+        "divorcee": 9,
+        "esm": 11,
+        "esmCarriedForward": 164
+      },
+      "mbc": {
+        "gen": 38,
+        "female": 17,
+        "total": 55,
+        "femaleGen": 8,
+        "widow": 9,
+        "divorcee": 0,
+        "esm": 0,
+        "esmCarriedForward": 42
+      },
+      "sahariya": {
+        "gen": 8,
+        "female": 4,
+        "total": 12,
+        "femaleGen": 2,
+        "widow": 2,
+        "divorcee": 0,
+        "esm": 1,
+        "esmCarriedForward": 0
+      }
+    },
+    "pwbd": {
+      "vi": 19,
+      "viCarriedForward": 93,
+      "hi": 11,
+      "hiCarriedForward": 94,
+      "ld": 12,
+      "ldCarriedForward": 75,
+      "md": 14,
+      "mdCarriedForward": 78,
+      "currentTotal": 56,
+      "carriedForwardTotal": 340,
+      "allTotal": 396
+    },
+    "sports": 19
+  }
+}
